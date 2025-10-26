@@ -1,0 +1,42 @@
+{
+  "namespace": "pause",
+  "marketplace_icon": {
+    "type": "image",
+    "texture": "textures/ui/ic_ap/marketplace_pause_menu_icon",
+    "layer": 3,
+    "size": [
+      24,
+      12
+    ]
+  },
+  "store_button_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "remove",
+        "where": {
+          "store_error_button@pause.store_error_button": {}
+        }
+      }
+    ],
+    "ignored": "false"
+  },
+  "store_button@pause.pause_button_template": {
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "remove",
+        "where": {
+          "binding_name": "#store_button_visible"
+        }
+      }
+    ],
+    "$pressed_button_name": "button.menu_settings",
+    "$button_text": "menu.settings"
+  },
+  "settings_button_small@common_buttons.light_content_button": {
+    "$pressed_button_name": "button.menu_store",
+    "$button_tts_header": "$store_button_text",
+    "$button_content": "pause.marketplace_icon"
+  }
+}
